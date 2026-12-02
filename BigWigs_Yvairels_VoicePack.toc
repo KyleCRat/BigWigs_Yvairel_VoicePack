@@ -1,4 +1,4 @@
-## Interface: 120100, 120105
+## Interface: 120107
 
 ## Title: BigWigs - |cff9b59b6Yvairel's Voice Pack - MID S1|r
 ## Version: 12.1.5-2
